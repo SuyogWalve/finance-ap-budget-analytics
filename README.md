@@ -5,7 +5,7 @@ Practice project on a synthetic finance dataset using SQL Server and Power BI.
 **What I built**
 - SQL views for AP ageing, budget vs actual and expense claims
 - Power BI star schema (4 dimensions, 3 facts) with DAX measures
-- 4 report pages: Overview, AP Ageing, Budget vs Actual, Claims, plus Key Insights
+- 5 report pages: Overview, AP Ageing, Budget vs Actual, Claims, plus Key Insights
 
 **Key findings**
 - 50.3% of payables (21.69M) are over 90 days old
